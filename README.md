@@ -16,6 +16,7 @@
 
 リンク↓
 
+http://github.com/j549zkamn-commits/Lightweight-Windows-launcher-for-general-users/releases/tag/WindowsLauncher
 ## 2.動作環境
 Windows7
 
