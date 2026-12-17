@@ -12,9 +12,7 @@
 ※exeファイルはセットアップインストローラではなくランチャー本体が入っているものになります。
 ### リリース
 
-一般公開用にリリースしております。
-
-リンク↓
+※一般ユーザ向けWindows軽量ランチャー一般公開版のダウンロードはこちら
 
 http://github.com/j549zkamn-commits/Lightweight-Windows-launcher-for-general-users/releases/tag/WindowsLauncher
 ## 2.動作環境
